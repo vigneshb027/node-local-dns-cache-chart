@@ -7,9 +7,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/aws-ebs-csi-driver
       apiVersion: v2
       appVersion: 1.16.1
-      created: "2025-11-04T08:59:18.040461766Z"
+      created: "2025-11-04T12:09:55.548493895Z"
       description: A Helm chart for AWS EBS CSI Driver
-      digest: ee4b2976634f51636b2d0252b3ccf2ad676dfa92e72210f267559329b3ba0a4c
+      digest: b3db45ddd1db5da02aa245ad3164b4ad4b47df633a99658a7666680941fb3f53
       home: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
       keywords:
         - aws
@@ -104,9 +104,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/aws-s3-proxy
       apiVersion: v2
       appVersion: "2.0"
-      created: "2025-11-04T08:59:18.040798281Z"
+      created: "2025-11-04T12:09:55.548840042Z"
       description: 'Reverse proxy for AWS S3 with basic authentication.  See here for configuration via environment variables: https://github.com/pottava/aws-s3-proxy#usage '
-      digest: 357821483699215b8bf9636837f3a10fea41f9932f81370335fa3322adfcde8f
+      digest: 4106a1c51668f94f870d17dbdf5877839b8c7ca1a86ce9b394488ced686d76a4
       home: https://github.com/pottava/aws-s3-proxy
       maintainers:
         - name: max-rocket-internet
@@ -204,9 +204,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/aws-service-events-exporter
       apiVersion: v2
       appVersion: 1.0.0
-      created: "2025-11-04T08:59:18.041135258Z"
+      created: "2025-11-04T12:09:55.549172242Z"
       description: 'This helm chart exports aws service events to prometheus via aws SQS queue, this include:  - [RDS events](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_Events.html) - [Elasticache events](https://docs.aws.amazon.com/AmazonElastiCache/latest/mem-ug/ECEvents.Viewing.html) '
-      digest: 79dd2a796538f5b573129408e2bbc00a2eee04303b5691c3f641e0524092e33e
+      digest: 9d20a28a0b61711e10b0b92a133ddbb855f8da6c92a1a26b87a24f78b62cc04a
       home: https://github.com/deliveryhero/aws-service-events-exporter
       maintainers:
         - name: nyambati
@@ -347,9 +347,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/aws-service-quotas-exporter
       apiVersion: v2
       appVersion: v1.3.2
-      created: "2025-11-04T08:59:18.041481301Z"
+      created: "2025-11-04T12:09:55.549549026Z"
       description: This exporter exports AWS service quotas and usage as Prometheus metrics
-      digest: d9d49614682200adde12b073e573d296a50c3be1c2e5d495f890ffc5786ff299
+      digest: 9a8bcaee94e3ab1c995573d743cb8aff095bfbdc760d1f21fc0bf1d8a4943150
       home: https://github.com/thought-machine/aws-service-quotas-exporter
       keywords:
         - aws
@@ -460,9 +460,9 @@ entries:
           - name: Helm chart source
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/aws-storage-class
       apiVersion: v2
-      created: "2025-11-04T08:59:18.041738079Z"
+      created: "2025-11-04T12:09:55.549811316Z"
       description: 'Creates a StorageClass. From here: https://github.com/kubernetes/kubernetes/blob/master/cluster/addons/storage-class/aws/default.yaml'
-      digest: badc0fde5494230fa05bd130f037ff4ca3712bd7d98f5681fbb29e61b74890c8
+      digest: 2b083cb01a6dbb4731cd846951b9cf23292cd12518849f6b3604f1bebfb4eb96
       home: https://github.com/deliveryhero/helm-charts
       maintainers:
         - name: max-rocket-internet
@@ -578,9 +578,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/backstage
       apiVersion: v2
       appVersion: v0.1.1-alpha.23
-      created: "2025-11-04T08:59:18.042661906Z"
+      created: "2025-11-04T12:09:55.550760478Z"
       description: A Helm chart for Backstage
-      digest: e54e905fd86e86c7fc09a3a8844ce4dd97b8c04bfb06764e43782417ec8f8e94
+      digest: 9cb893f65bfc65cc2f2e78d90834b83ae2aa7ef38ef4417247991f11f24345ed
       home: https://github.com/backstage/backstage
       maintainers:
         - name: javad-hajiani
@@ -853,9 +853,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/backstage-mono
       apiVersion: v2
       appVersion: 0.0.1
-      created: "2025-11-04T08:59:18.042941997Z"
+      created: "2025-11-04T12:09:55.551043928Z"
       description: A Helm chart for simple backstage deployment. This chart deploys a single pod for both backstage frontend and backend.
-      digest: f885426c8ad71de3fb3f09aafef8a3a190af5dbe7c0072ff29d7bdd035c59f84
+      digest: b63e9f5a160832948d85172e7391ca7d908347e6e834acfc01890f0ffed1b0e7
       home: https://github.com/backstage/backstage
       maintainers:
         - name: goelankitt
@@ -918,14 +918,14 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/cachet
       apiVersion: v2
       appVersion: 2.3.15
-      created: "2025-11-04T08:59:18.047362704Z"
+      created: "2025-11-04T12:09:55.555138414Z"
       dependencies:
         - condition: postgresql.enabled
           name: postgresql
           repository: https://charts.bitnami.com/bitnami
           version: 11.6.26
       description: The open source status page system
-      digest: d0cc61a14ea67e0be724a4a39dca30950a263ce40bd595fd4dcf7b519f37dc24
+      digest: 683891e11003fc966efe047a0416f4c72b1f310a0cbef400868e7a01db29169f
       home: https://cachethq.io/
       maintainers:
         - name: nyambati
@@ -1028,9 +1028,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/cloudhealth-collector
       apiVersion: v2
       appVersion: "957"
-      created: "2025-11-04T08:59:18.047728394Z"
+      created: "2025-11-04T12:09:55.555503125Z"
       description: 'Deploys a k8s pod to collect data and generate reports based or resources usages, costs and other possibilities. Please check more about it on: https://www.cloudhealthtech.com/solutions/containers  Chart based on its official k8s resources: https://s3.amazonaws.com/cloudhealth-public/containers/kubernetes-collector-pod-template.yaml  A Cloudhealth account is required.  To install the chart a valid api token should be generated from adding a new cluster: https://apps.cloudhealthtech.com/containers_clusters '
-      digest: 200534adb87e5320a1e250d892491210951b0a11ef46c9f893d44aae46fbe266
+      digest: 9055b14f23540f902a61e803cf2ea84818685cf3a1b85e600ef30bc2f145b5b3
       home: https://github.com/deliveryhero/helm-charts
       maintainers:
         - name: max-rocket-internet
@@ -1153,9 +1153,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/cluster-overprovisioner
       apiVersion: v2
       appVersion: "3.9"
-      created: "2025-11-04T08:59:18.048192226Z"
+      created: "2025-11-04T12:09:55.555980487Z"
       description: 'This chart provide a buffer for cluster autoscaling to allow overprovisioning of cluster nodes. This is desired when you have work loads that need to scale up quickly without waiting for the new cluster nodes to be created and join the cluster.  It works by creating a deployment that creates pods of a lower than default `PriorityClass`. These pods request resources from the cluster but don''t actually consume any resources. These pods are then evicted allowing other normal pods to be created while also triggering a scale-up by the [cluster-autoscaler](https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler).  This approach is the [current recommended method to achieve overprovisioning](https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md#how-can-i-configure-overprovisioning-with-cluster-autoscaler). '
-      digest: 6c8c59539c8529e617459487de7bf344378b51bb774e501b5ba72043e2d7a021
+      digest: 9371f571d4e21a0a65e40d99e108a9676e50ffb11055739285e929d30179a791
       home: https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -1608,9 +1608,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/cortex-gateway
       apiVersion: v2
       appVersion: v1.1.0
-      created: "2025-11-04T08:59:18.048510658Z"
+      created: "2025-11-04T12:09:55.55631978Z"
       description: A Helm chart for cortex-gateway
-      digest: 99d5a9c82f4171801a8bc75d840aae2063658da2454f95099be3c1314d65a210
+      digest: dd0ac331fd38464636341f888fb883be6927e6b2fefb5d6cbc422dc337d97449
       home: https://github.com/rewe-digital/cortex-gateway
       maintainers:
         - name: goelankitt
@@ -1725,9 +1725,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/datadog-controller
       apiVersion: v2
       appVersion: "0.1"
-      created: "2025-11-04T08:59:18.048982606Z"
+      created: "2025-11-04T12:09:55.556754853Z"
       description: 'This is a simple [Kubernetes Controller](https://kubernetes.io/docs/concepts/architecture/controller/) to allow [Datadog Monitors](https://docs.datadoghq.com/monitors/) to be created, updated or deleted from custom resources in Kubernetes.  You will need to set `datadog.client_api_key` and `datadog.client_app_key` when installing the chart. These keys can be found at https://app.datadoghq.eu/account/settings#api or https://app.datadoghq.com/account/settings#api  Here''s an example `DatadogMonitor` resource:  ```yaml apiVersion: datadoghq.com/v1beta1 kind: DatadogMonitor metadata:   name: apm-error-rate-example spec:   name: my-service error rate   query: "avg(last_5m):sum:trace.http.request.errors{env:stg,service:my-service} / sum:trace.http.request.hits{env:stg,service:my-service} > 1"   type: "query alert"   message: Service my-service has a high error rate on env:stg ``` '
-      digest: c6787a1a485f5961ffc999ecdee31dad94c5cc7d9047355cb15c8d4ffdedecac
+      digest: a388962f619596c9b832fb6354b5babb6876fbbedf5ef751b4eaf0b5c351591d
       home: https://github.com/max-rocket-internet/datadog-controller
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -1790,9 +1790,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/dregsy
       apiVersion: v2
       appVersion: 0.4.3
-      created: "2025-11-04T08:59:18.049380856Z"
+      created: "2025-11-04T12:09:55.557151514Z"
       description: Dregsy lets you sync Docker images between registries, public or private through defined sync tasks can be invoked as one-off or periodic task.
-      digest: 87212ead4c45ad04b14901333ab1fdb94cb6b6425125beafcf72c297dbfe662c
+      digest: 7481b9d0a82549f01e583fc4606286ebfaab5753b25453bc8874ab0f60c62931
       home: https://github.com/xelalexv/dregsy
       maintainers:
         - name: nyambati
@@ -1891,9 +1891,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/field-exporter
       apiVersion: v2
       appVersion: v1.3.1
-      created: "2025-11-04T08:59:18.049810135Z"
+      created: "2025-11-04T12:09:55.55756703Z"
       description: 'A chart to install [field-exporter](https://github.com/deliveryhero/field-exporter). This controller is used to fill the gap in [k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector) for exporting value from Config Connector managed resources into Secrets and ConfigMaps. '
-      digest: fa057a28d4705376aa7088cf71aabab7b69e62caa6dd44e55cf540f79e61d2a9
+      digest: 34bc3ec29bfd3acbbb9ffb698706c17c084dc150e5ca45409fe27dd54942ca9e
       home: https://github.com/deliveryhero/field-exporter
       maintainers:
         - name: vzholudev
@@ -2068,9 +2068,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/gripmock
       apiVersion: v2
       appVersion: 1.10.1
-      created: "2025-11-04T08:59:18.050211271Z"
+      created: "2025-11-04T12:09:55.557951027Z"
       description: 'A chart to install [gripmock](https://github.com/tokopedia/gripmock). A mock server for GRPC services. It uses `.proto` file(s) to generate the implementation of gRPC service(s) for you.  > **Note:** > > The latest version (v1.10 - default) of gripmock is requiring `go_package` declaration in the `.proto` file. This is due to the latest update of `protoc` plugin that is used by gripmock is making the `go_package` declaration mandatory. > > Version v1.11.1-beta release is available by overriding the `image.tag` in your `values.yaml` file. This version supports **NO** declaration of `go_package`. '
-      digest: 1bdcfc7b6a3f07e06eb2ff03d33e29cb792e56ffb0cc46018fdbd098863e57f1
+      digest: 36c1314c0330fb2a8c769b323fa59ecd99ff0df1c6b5fa373862962a075f61ac
       maintainers:
         - email: marcelo.aplanalp@deliveryhero.com
           name: MarceloAplanalp
@@ -2138,9 +2138,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/hoppscotch
       apiVersion: v2
       appVersion: 2024.8.2
-      created: "2025-11-04T08:59:18.050476344Z"
+      created: "2025-11-04T12:09:55.558211182Z"
       description: A free, fast and beautiful API request builder
-      digest: 9467fa84a0929425e0613555785e4685d74193554458bd182fe5d3f77d5c435c
+      digest: f444ad9d51a138dee56c184195544f01e7da87cda398b4a20358e386fffca53c
       home: https://github.com/hoppscotch/hoppscotch
       maintainers:
         - name: javad-hajiani
@@ -2218,9 +2218,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/k8s-cloudwatch-adapter
       apiVersion: v2
       appVersion: 0.9.0
-      created: "2025-11-04T08:59:18.050837335Z"
+      created: "2025-11-04T12:09:55.558550336Z"
       description: 'An implementation of the Kubernetes Custom Metrics API and External Metrics API for AWS CloudWatch metrics. This adapter allows you to scale your Kubernetes deployment using the Horizontal Pod Autoscaler (HPA) with metrics from AWS CloudWatch. '
-      digest: 9bd667f0b05e4a60d69521300b1e2742688844628b07e18a21fc8ca200cd7380
+      digest: 2c357f731f6c3374fbb59af2a64b3ce92551bce8b51b213a010f8c3158f1efcd
       home: https://github.com/awslabs/k8s-cloudwatch-adapter
       maintainers:
         - name: max-rocket-internet
@@ -2298,9 +2298,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/k8s-event-logger
       apiVersion: v2
       appVersion: "2.1"
-      created: "2025-11-04T08:59:18.052127507Z"
+      created: "2025-11-04T12:09:55.559177407Z"
       description: 'This chart runs a pod that simply watches Kubernetes Events and logs them to stdout in JSON to be collected and stored by your logging solution, e.g. [fluentd](https://github.com/helm/charts/tree/master/stable/fluentd) or [fluent-bit](https://github.com/helm/charts/tree/master/stable/fluent-bit).  https://github.com/max-rocket-internet/k8s-event-logger  Events in Kubernetes log very important information. If are trying to understand what happened in the past then these events show clearly what your Kubernetes cluster was thinking and doing. Some examples:  - Pod events like failed probes, crashes, scheduling related information like `TriggeredScaleUp` or `FailedScheduling` - HorizontalPodAutoscaler events like scaling up and down - Deployment events like scaling in and out of ReplicaSets - Ingress events like create and update  The problem is that these events are simply API objects in Kubernetes and are only stored for about 1 hour. Without some way of storing these events, debugging a problem in the past very tricky. '
-      digest: 5db7683c82f5ce7d1a50f7c98aa14235caeab837f0b5d5e5b73882c87f6715ab
+      digest: e79b7b61d32cc5a29889648506f643c9aff5d4d1b32f031b61cba596dfee3b71
       home: https://github.com/max-rocket-internet/k8s-event-logger
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -2503,9 +2503,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/k8s-resources
       apiVersion: v2
       appVersion: 0.0.1
-      created: "2025-11-04T08:59:18.052529264Z"
+      created: "2025-11-04T12:09:55.559589637Z"
       description: 'Not an application but a Helm chart to create any and many resources in Kubernetes.  Currently supports:  - CronJob - ConfigMap - Custom resources from CustomResourceDefinition - HorizontalPodAutoscaler - Ingress - Namespace - Secret - Service - ServiceAccount - ScaledObject (KEDA) - ClusterRole - ClusterRoleBinding  Every resource type can have custom labels, annotations or a `fullnameOverride` set. See default [values.yaml](https://github.com/deliveryhero/helm-charts/blob/master/stable/k8s-resources/values.yaml) for examples. '
-      digest: 675a7253f8570083486a8891efd00788db455a99d366b5a527fcdbf65890b1fa
+      digest: 66f6d8ced90c440403e75ee14c36df94f990f1e4bd90ea33d167a60cf7e6fb9e
       home: https://github.com/deliveryhero/helm-charts
       maintainers:
         - name: max-rocket-internet
@@ -2742,9 +2742,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/killgrave
       apiVersion: v2
       appVersion: 0.4.1
-      created: "2025-11-04T08:59:18.052903189Z"
+      created: "2025-11-04T12:09:55.559942335Z"
       description: 'A chart to install [killgrave](https://github.com/friendsofgo/killgrave), a simulator for HTTP-based APIs.  In its more basic setup, this chart requires a `configmap` including all _imposters_ (the definition of a request-response pair) '
-      digest: 0c858b3527608e0ad6153ed53f979d2268b0c813c82fa01be3aff76ad52daac3
+      digest: eef3163949800ed9d905556c5a978fc427096e9640548cf5487ac718772a66d6
       icon: https://avatars.githubusercontent.com/u/36798605?v=4&s=160
       maintainers:
         - email: marcelo.aplanalp@deliveryhero.com
@@ -2789,9 +2789,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/kube-bench
       apiVersion: v2
       appVersion: 0.8.0
-      created: "2025-11-04T08:59:18.053210841Z"
+      created: "2025-11-04T12:09:55.560708456Z"
       description: Helm chart to deploy run kube-bench as a cronjob on aks, gke or eks.
-      digest: 735d98410fd12a809c6aa1fb273428162cd3c11b9230ca9b24afed02d4ff0706
+      digest: 0fe9bf8892bdace7ab8242f7d8ea30e15f72c88eb7e9551beaa4a570a6953061
       home: https://github.com/aquasecurity/kube-bench
       icon: https://raw.githubusercontent.com/aquasecurity/kube-bench/0d1bd2bbd95608957be024c12d03a0510325e5e2/docs/images/kube-bench.png
       maintainers:
@@ -3071,9 +3071,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/kube-downscaler
       apiVersion: v2
       appVersion: 23.2.0-6-gc9b88e8
-      created: "2025-11-04T08:59:18.053823941Z"
+      created: "2025-11-04T12:09:55.562244013Z"
       description: Scale down Kubernetes deployments after work hours
-      digest: 83e84e7b49d069d0c544fbd6cd229d0d57429990bbd610171444d98f3323cbb7
+      digest: f3e4c4e24a21ae5cba27482a41910abfa539c16e472f3fd9b637ab2eb7601351
       home: https://codeberg.org/hjacobs/kube-downscaler
       keywords:
         - k8s pods scheduler
@@ -3473,9 +3473,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/kubecost-reports-exporter
       apiVersion: v2
       appVersion: 2.0.0
-      created: "2025-11-04T08:59:18.054149557Z"
+      created: "2025-11-04T12:09:55.562701347Z"
       description: 'Helm chart for exporting kubernetes cost reports to AWS s3 bucket. N/B We have updated chart to use V2 scripts using allocations and assets api. if you are using old installation please use v1 chart '
-      digest: 4249b8c7117129497392d2d014d14565ebadc8235f6b47c610dce4d75b27c36c
+      digest: 47132672d20772c85a0f48846d96d26fd99b9d0738243bf8afef1563d350690e
       home: https://www.kubecost.com
       keywords:
         - kubecost
@@ -3801,9 +3801,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/labelsmanager-controller
       apiVersion: v2
       appVersion: 1.0.0
-      created: "2025-11-04T08:59:18.054460655Z"
+      created: "2025-11-04T12:09:55.563041623Z"
       description: 'This is a simple [Kubernetes Controller](https://kubernetes.io/docs/concepts/architecture/controller/) that injects required default labels into pods on creation.  Here''s an example `Labels` resource:  ```yaml apiVersion: labels.deliveryhero.com/v1beta1 kind: Labels metadata: name: labels-sample spec: priority: 1 # labels with highest priority takes precendence labels:     country: DE     env: stg     region: eu  ``` '
-      digest: abcf2083419aa63e0a1d3ee7632c304ede4a1edc690d0c303a3fd93b35c1f346
+      digest: 6fcc51d4c55c4e64a0f80c277940609bd9f3df7f0a789ddcd858c35b695dd099
       home: https://github.com/deliveryhero/labelsmanager-controller
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -3911,14 +3911,14 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/listmonk
       apiVersion: v2
       appVersion: v2.1.0
-      created: "2025-11-04T08:59:18.057958449Z"
+      created: "2025-11-04T12:09:55.566731654Z"
       dependencies:
         - condition: postgresql.enable
           name: postgresql
           repository: https://charts.bitnami.com/bitnami
           version: 11.6.26
       description: A Helm chart for listmonk application
-      digest: e427518c171605b8000728da730552e594121118e5abed35fa0b92528b481cb7
+      digest: 9f29edb0a1d14ac4e9b3605cc42996d10d620f14235c9fb3bbe036f8c16c287b
       home: https://github.com/knadh/listmonk
       maintainers:
         - name: javad-hajiani
@@ -4004,9 +4004,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/locust
       apiVersion: v2
       appVersion: 2.32.2
-      created: "2025-11-04T08:59:18.059356308Z"
+      created: "2025-11-04T12:09:55.567550343Z"
       description: 'A chart to install Locust, a scalable load testing tool written in Python.  This chart will setup everything required to run a full distributed locust environment with any amount of workers.  This chart will also create configmaps for storing the locust files in Kubernetes, this way there is no need to build custom docker images.  By default it will install using an example locustfile and lib from [stable/locust/locustfiles/example](https://github.com/deliveryhero/helm-charts/tree/master/stable/locust/locustfiles/example). When you want to provide your own locustfile, you will need to create 2 configmaps using the structure from that example:  ```console kubectl create configmap my-loadtest-locustfile --from-file path/to/your/main.py kubectl create configmap my-loadtest-lib --from-file path/to/your/lib/ ```  And then install the chart passing the names of those configmaps as values:  ```console helm install locust oci://ghcr.io/deliveryhero/helm-charts/locust \   --set loadtest.name=my-loadtest \   --set loadtest.locust_locustfile_configmap=my-loadtest-locustfile \   --set loadtest.locust_lib_configmap=my-loadtest-lib ``` '
-      digest: c9a3d43149792918cd4f2dae4a802475a56eb15db14fc49bf0e042873fd3ee11
+      digest: f994b856a5be0aa49f0888dfd3f9a849e9cfc3676b61553ac18761fe2ca9f25f
       home: https://github.com/locustio/locust
       icon: https://locust.io/static/img/logo.png
       maintainers:
@@ -4833,9 +4833,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/metabase
       apiVersion: v2
       appVersion: v0.45.2
-      created: "2025-11-04T08:59:18.059861608Z"
+      created: "2025-11-04T12:09:55.568251322Z"
       description: The easy, open source way for everyone in your company to ask questions and learn from data.
-      digest: 5e339354b73022e0a106a7e66bd50c6b9a5894c62d587959eb88972ac436046b
+      digest: eaa055e6f89cb520ed4dca24f4a438199c154c6322eeec54afff063714957700
       home: http://www.metabase.com/
       icon: http://www.metabase.com/images/logo.svg
       maintainers:
@@ -4982,9 +4982,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/mlflow
       apiVersion: v2
       appVersion: 1.9.1
-      created: "2025-11-04T08:59:18.060221857Z"
+      created: "2025-11-04T12:09:55.569268471Z"
       description: 'A Helm chart to install MLflow tracking, a tool to track Machine Learning experiments.  This Helm chart is using Postgresql as backend and S3 as artifact store. Contributions for other backends and artifacts store are welcome. '
-      digest: b08fc7a1bbdcb74021a4552094cacdea3d6389b9bd59dfe6860742bfffb51b29
+      digest: 65f01b9ac5f28dc2d32a6045cf4c1479f6ce0166f15e2cfb195b99b4f77c263c
       home: https://www.mlflow.org/
       icon: https://www.mlflow.org/docs/latest/_static/MLflow-logo-final-black.png
       keywords:
@@ -5240,9 +5240,9 @@ entries:
         config.giantswarm.io/version: 1.x.x
       apiVersion: v1
       appVersion: 1.10.3
-      created: "2025-11-04T08:59:18.060522436Z"
+      created: "2025-11-04T12:09:55.569604258Z"
       description: Helm chart for net-exporter.
-      digest: c86c55d5b5300cabd5f10594b3c2d05cd05f6dc7c5a8798b9488ceb38a6c0fab
+      digest: 9f4f8d28bcdf4d684df05dfb9a00caae215d94b9d34876fadc42ec2465503969
       home: https://github.com/giantswarm/net-exporter
       maintainers:
         - name: pciang
@@ -5288,9 +5288,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/newrelic-controller
       apiVersion: v2
       appVersion: "0.8"
-      created: "2025-11-04T08:59:18.060824809Z"
+      created: "2025-11-04T12:09:55.569900982Z"
       description: A controller for managing New Relic settings
-      digest: 7ba117dd7a7f28340ca890b97cb3a63ff43574cd74bde95d1636c347cdbe44d7
+      digest: b91e7093a1f13e427bf4f214d064b20b1d8349c9e25166cdf1f671c351ebddb6
       home: https://github.com/max-rocket-internet/newrelic-controller
       maintainers:
         - name: max-rocket-internet
@@ -5338,9 +5338,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/node-local-dns
       apiVersion: v2
       appVersion: 1.23.1
-      created: "2025-11-04T08:59:18.061394778Z"
+      created: "2025-11-04T12:09:55.570513136Z"
       description: 'A chart to install node-local-dns.  NodeLocal DNSCache improves Cluster DNS performance by running a DNS caching agent on cluster nodes as a DaemonSet.  In today''s architecture, Pods in ''ClusterFirst'' DNS mode reach out to a kube-dns serviceIP for DNS queries. This is translated to a kube-dns/CoreDNS endpoint via iptables rules added by kube-proxy. With this new architecture, Pods will reach out to the DNS caching agent running on the same node, thereby avoiding iptables DNAT rules and connection tracking. The local caching agent will query kube-dns service for cache misses of cluster hostnames ("cluster.local" suffix by default).  Further documentation is [here](https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/)  This helm chart works for both kube-proxy setups (iptables or ipvs). '
-      digest: 4dc8a34c5fb0e84a7164868c1fee78052798e41fc8b853fae441e0563607bb59
+      digest: 43c3e14dcebed05b59b2bb5590210771bd1e7cc8ad7a563ba8c33d4538366385
       icon: https://miro.medium.com/max/641/1*q3vcbyVXcvaRnFLEQEHrXw.png
       maintainers:
         - name: gabrieladt
@@ -5775,9 +5775,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/node-problem-detector
       apiVersion: v2
       appVersion: v0.8.20
-      created: "2025-11-04T08:59:18.061985908Z"
+      created: "2025-11-04T12:09:55.571091686Z"
       description: 'This chart installs a [node-problem-detector](https://github.com/kubernetes/node-problem-detector) daemonset. This tool aims to make various node problems visible to the upstream layers in cluster management stack. It is a daemon which runs on each node, detects node problems and reports them to apiserver. '
-      digest: 1af35af509751a050da3c53b4ac45519ebcd188730cf07a854ff3455e58e45d1
+      digest: 1a8b57933fbe38d6e58d0015d8119756f72cafae7b755ba6780affbff1b7c7a7
       home: https://github.com/kubernetes/node-problem-detector
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -6752,9 +6752,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/pg-repack-scheduler
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.06241774Z"
+      created: "2025-11-04T12:09:55.571556224Z"
       description: 'For running [pg_repack](https://github.com/reorg/pg_repack) as a `Job` or `CronJob`. By default the `CronJob` is disabled but a new `Job` can be created adhoc like this:  ```console kubectl create job pg-repack --from=cronjob/pg-repack-scheduler ``` '
-      digest: ea228f99d93eabd303072f6d90a78e53c0a47cae536c1a2c843d178039e82e4f
+      digest: 0acc090af1c4657547b682362c3e727eb1a31e6154e1e57d51251e1c0a028293
       home: https://github.com/deliveryhero/helm-charts
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -6795,9 +6795,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/postgres-controller
       apiVersion: v2
       appVersion: "0.5"
-      created: "2025-11-04T08:59:18.062737936Z"
+      created: "2025-11-04T12:09:55.571856735Z"
       description: A controller for managing PostgreSQL databases, roles and more
-      digest: 48de0809e159e457aa4e9b885c41d8c19c2d8dbc6172aba571b2e27dd2ea6724
+      digest: ee1936e18558ca897f992897391fd5e69537c7cfccba9a0c1c2259a0a0b5433c
       home: https://github.com/max-rocket-internet/postgres-controller
       maintainers:
         - name: max-rocket-internet
@@ -6876,9 +6876,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/priority-class
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.062916718Z"
+      created: "2025-11-04T12:09:55.572037813Z"
       description: A very simple chart that creates priority classes
-      digest: cf7da399b018de75f09e6aad9fc81d815dae0a053d66b9908812b74df8b539fc
+      digest: 9cd7e33e52f3ef7414165fe34146190fac2bfd74c69ae8394b73dbde8360ef8e
       home: https://kubernetes.io/docs/concepts/configuration/pod-priority-preemption/
       maintainers:
         - name: max-rocket-internet
@@ -6907,9 +6907,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-aws-costs-exporter
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.063187181Z"
+      created: "2025-11-04T12:09:55.57233054Z"
       description: Exporter for AWS Cost Explorer daily costs
-      digest: f3ba29bfe04240540d73af2cdebe928e251c439165fcad1aeeec60cc3e5c9fee
+      digest: 13e1829acd1694016a86c4ff8e5f0c699a25038a773679f4c19623d6ef8d4b94
       home: https://github.com/nachomillangarcia/prometheus_aws_cost_exporter
       maintainers:
         - name: max-rocket-internet
@@ -6972,9 +6972,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-aws-health-exporter
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.063464978Z"
+      created: "2025-11-04T12:09:55.572614119Z"
       description: AWS Health API Exporter for Prometheus
-      digest: dd136e7fbc19e71a92a5ebe4789d4676273850460d9ca2acd4572365f31c6c34
+      digest: db30bdd93e3cc83a58613e64686d08b49d5c6e2f062fb08fa986f2d9c839fdac
       home: https://github.com/Jimdo/aws-health-exporter
       maintainers:
         - name: max-rocket-internet
@@ -7056,9 +7056,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-aws-limits-exporter
       apiVersion: v2
       appVersion: 0.6.0
-      created: "2025-11-04T08:59:18.06381572Z"
+      created: "2025-11-04T12:09:55.572940358Z"
       description: 'This helmchart provides a Prometheus metrics endpoint that exposes AWS usage and limits as reported by the AWS Trusted Advisor API. '
-      digest: 9fdfc54b5de970ac6ed7b9898d952b3f0b8987789f285219f2e11cf361e48b95
+      digest: 562ab20ddea556230558f1414086cb78e1787bc38c0aa0493c2aa0bdb3805c8d
       home: https://github.com/danielfm/aws-limits-exporter
       maintainers:
         - name: javad-hajiani
@@ -7189,9 +7189,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-cloudflare-exporter
       apiVersion: v2
       appVersion: 1.2.0
-      created: "2025-11-04T08:59:18.064092474Z"
+      created: "2025-11-04T12:09:55.573239958Z"
       description: Cloudflare metrics exporter
-      digest: 285271c44fb7843daf0c1bbc114ec41db56f736f33101ede0270f57dde0ff2d4
+      digest: 04b4c4a43a099e8f7d2429907f69c6dfba94a5447d59f2583bc52a06e0e6baa5
       home: https://github.com/wehkamp/docker-prometheus-cloudflare-exporter
       maintainers:
         - name: javad-hajiani
@@ -7224,9 +7224,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-k8s-events-exporter
       apiVersion: v2
       appVersion: v1.0.0
-      created: "2025-11-04T08:59:18.06440219Z"
+      created: "2025-11-04T12:09:55.573553113Z"
       description: Exporter for kubernetes events
-      digest: 2bcfe84b83398204fa9c050cbcfccdc7f30410056e309071cd9d15cf5e4c131f
+      digest: f522a1ff9b9014ea85af07d9001018094930e4386e703448649ada7f50985892
       home: https://github.com/caicloud/event_exporter
       maintainers:
         - name: max-rocket-internet
@@ -7304,9 +7304,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-locust-exporter
       apiVersion: v2
       appVersion: v0.4.1
-      created: "2025-11-04T08:59:18.064980556Z"
+      created: "2025-11-04T12:09:55.574120302Z"
       description: A Helm chart a prometheus exporter locust load test metrics
-      digest: 890c05bc48816ffc06de982f39bff7a619816428cf06ce439fd17157d124cc79
+      digest: 4f72ea89a186bf6d6b0146c8413daca676c73c55e22917b7bc1bebfc3a9ab6d7
       home: https://github.com/ContainerSolutions/locust_exporter
       maintainers:
         - name: max-rocket-internet
@@ -7414,9 +7414,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-new-relic-app-exporter
       apiVersion: v2
       appVersion: 0.0.2
-      created: "2025-11-04T08:59:18.065815Z"
+      created: "2025-11-04T12:09:55.574531891Z"
       description: A Helm chart a prometheus exporter for a single New Relic application
-      digest: 47640843ae52f110fddb39c799b382a8962768a35f44bb7a139a409bc04bddd4
+      digest: 7cfa5ea348e18ee22faea2d8b33d2f4146ef8ddcb8b60fbf21ef3569d7d0ff6c
       home: https://github.com/previousnext/newrelic-exporter
       maintainers:
         - name: max-rocket-internet
@@ -7449,9 +7449,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-new-relic-exporter
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.06618602Z"
+      created: "2025-11-04T12:09:55.574820189Z"
       description: Prometheus exporter for New Relic data. Requires a New Relic account.
-      digest: d36c5d825a15bc821bc3587c3fc38e0d2b61db1ad467f03097bd8f08dabd09f9
+      digest: 1ea9cbd1c70e1f325139f0167d1b6d1250c4f9888b3cddf37a864eec340165e2
       home: https://github.com/jfindley/newrelic_exporter
       maintainers:
         - name: max-rocket-internet
@@ -7499,9 +7499,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-sentry-exporter
       apiVersion: v2
       appVersion: 0.5.0
-      created: "2025-11-04T08:59:18.066455381Z"
+      created: "2025-11-04T12:09:55.57528101Z"
       description: Exports sentry project metrics for prometheus.
-      digest: f15c23473205f5b7d434b66e93a2a6461f97aa4d947534022c64e5904b1719a9
+      digest: b041d31ad948d605ead2eb7cd3c7037ce5a6cdc43b60b3a42759931ac9f53998
       home: https://github.com/ujamii/prometheus-sentry-exporter
       maintainers:
         - name: max-rocket-internet
@@ -7564,9 +7564,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-soti-mobicontrol-exporter
       apiVersion: v2
       appVersion: "0.6"
-      created: "2025-11-04T08:59:18.067049515Z"
+      created: "2025-11-04T12:09:55.576472567Z"
       description: A Helm chart a prometheus exporter for SOTI MobiControl metrics
-      digest: ac15de483aa4c4b77ebfb1dc27ad393cf60bb40e00f1ec262fa88eb4719b2de6
+      digest: a56b53d171cf742e485e63f82fc0c534ce0fb8c36565c05dd102f63db2fe688a
       home: https://github.com/max-rocket-internet/soti-mobicontrol-exporter
       maintainers:
         - name: max-rocket-internet
@@ -7599,9 +7599,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-spot-termination-exporter
       apiVersion: v2
       appVersion: 0.0.2
-      created: "2025-11-04T08:59:18.067362447Z"
+      created: "2025-11-04T12:09:55.576867043Z"
       description: Spot instance termination exporter for Prometheus
-      digest: cc5c8cafef19d039e50121c35c6c8866f81662bbc0b75a74013e633fa505b553
+      digest: ca55ae47b3ff2084027e36104adb199e9a565283da73ada796c415e4030b5e5f
       home: https://github.com/banzaicloud/spot-termination-exporter
       maintainers:
         - name: sietevecesmal
@@ -7694,9 +7694,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/prometheus-statsd-exporter
       apiVersion: v2
       appVersion: v0.18.0
-      created: "2025-11-04T08:59:18.06766491Z"
+      created: "2025-11-04T12:09:55.577260799Z"
       description: StatsD to Prometheus metrics exporter
-      digest: 115e89050141b718c8b4247b384fbe8293081e0622088634b24cfc67f79b36d1
+      digest: b6fbf534c9b70907debdb1f9443ea277f740d44ac6ecd5d2b501b4cae4474b35
       home: https://github.com/prometheus/statsd_exporter
       maintainers:
         - name: max-rocket-internet
@@ -7759,9 +7759,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/rds-downscaler
       apiVersion: v2
       appVersion: "1.0"
-      created: "2025-11-04T08:59:18.067968995Z"
+      created: "2025-11-04T12:09:55.577607997Z"
       description: 'A small python script that runs on a cron schedule and periodically downscales AWS RDS instances.  It will filter RDS instances/clusters by tag key and value or a particular cluster specified with cluster identifier. '
-      digest: ea3af9a3050a414c4f89db3b2fedd02f5eb707c7900da54e9704d66611705924
+      digest: 13cb37c418046aec1c0f140c7ceeb2d86e854e43995da99be0bf051f62ab4224
       home: https://github.com/deliveryhero/helm-charts
       icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
       keywords:
@@ -7848,9 +7848,9 @@ entries:
           - name: Helm chart source
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/service-account
       apiVersion: v2
-      created: "2025-11-04T08:59:18.068147707Z"
+      created: "2025-11-04T12:09:55.577804965Z"
       description: 'Creates a ServiceAccount, ClusterRoleBinding and a ClusterRole with some provided rules.  This is useful when used with [IAM roles for service accounts](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html) '
-      digest: 60b96b59afc2defd54d49cf3567e33bcfae0057c6d7a42105edf2a82c406ac92
+      digest: 5134884d55b7f0546d87fb5516d3b1894dac109ba5a649d692a77a78b0f297d6
       home: https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/
       maintainers:
         - name: max-rocket-internet
@@ -7902,9 +7902,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/superset
       apiVersion: v2
       appVersion: latest
-      created: "2025-11-04T08:59:18.068765977Z"
+      created: "2025-11-04T12:09:55.578501816Z"
       description: A Helm chart for Apache Superset
-      digest: 146c95208f65f989045fc2d8de3b4bcf4f2fdd59fc6d9ae160db95454f40353c
+      digest: b197957ced294ec1fa93ab4e32bba6b189b94323c794e1f50c459fc241658099
       home: https://superset.apache.org/
       keywords:
         - apache
@@ -8278,9 +8278,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/toxiproxy
       apiVersion: v2
       appVersion: 2.7.0
-      created: "2025-11-04T08:59:18.069239808Z"
+      created: "2025-11-04T12:09:55.579008472Z"
       description: 'A TCP proxy to simulate network and system conditions for chaos and resiliency testing.  By default the chart will install toxiproxy with blank configuration. You can add [toxics](https://github.com/Shopify/toxiproxy#toxics) to the running configuration using the [API](https://github.com/Shopify/toxiproxy#http-api).  For large configurations it is easier to store your toxics in a JSON file, in a `ConfigMap` and pass this to the chart to be used by toxiproxy:  ```console kubectl create configmap my-toxiproxy-config --from-file path/to/your/toxiproxy.json ```  And then install the chart passing the name of the `ConfigMap` as a value:  ```console helm install toxiproxy deliveryhero/toxiproxy --set toxiproxyConfig=my-toxiproxy-config ``` '
-      digest: 94ca8bc1c310e0b8f7a72e1bd42c3cbbcf90e81dce635c646d1e7a862e2372c6
+      digest: 52de549ddf6c2776d522c164ed7727f3afa8f39e9e806ba4d88fd147772b7008
       home: https://github.com/Shopify/toxiproxy
       maintainers:
         - name: nreymundo
@@ -8488,7 +8488,7 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/weblate
       apiVersion: v2
       appVersion: 4.2-1
-      created: "2025-11-04T08:59:18.077003111Z"
+      created: "2025-11-04T12:09:55.587310832Z"
       dependencies:
         - condition: postgresql.enabled
           name: postgresql
@@ -8499,7 +8499,7 @@ entries:
           repository: https://charts.bitnami.com/bitnami
           version: 17.0.10
       description: Free web-based translation management system.
-      digest: 94889ef61fb2c88c5578ede48621257ec9db0bb724a156711c62ba5039e850bd
+      digest: 8e9c3f19a965d06008228aaed34895cdc510807f90686281e80ab43f6dd2438a
       home: https://weblate.org
       maintainers:
         - name: sietevecesmal
@@ -8593,9 +8593,9 @@ entries:
             url: https://github.com/deliveryhero/helm-charts/tree/master/stable/wiremock
       apiVersion: v2
       appVersion: 2.26.0
-      created: "2025-11-04T08:59:18.077641798Z"
+      created: "2025-11-04T12:09:55.587938664Z"
       description: 'A service virtualization tool (some call it mock server) for testing purposes.  This is a templated deployment of [WireMock](http://wiremock.org/) for mocking services during test scenario execution for load tests as well as for manual and automated QA purposes.  By default the chart will install WireMock with only a `/status` mapping for readiness probes.  One can utilize it''s HTTP API as well as the file configuration documented in the [Running as a Standalone Process](http://wiremock.org/docs/running-standalone/) described in the "Configuring via JSON over HTTP" and "JSON file configuration" chapters.  The JSON file configuration is the recommended setup and the [stub mappings](http://wiremock.org/docs/stubbing/) should be provided in `ConfigMap`s one per folder.  > :warning: both folders `mappings` and `__files` are optional but each folder requires it''s own `ConfigMap`. The `-mappings` and `-files` suffixes are obligate.  ```console kubectl create configmap my-service1-stubs-mappings --from-file=path/to/your/service1/mappings kubectl create configmap my-service1-stubs-files --from-file=path/to/your/service1/__files  kubectl create configmap my-service2-stubs-mappings --from-file=path/to/your/service2/mappings kubectl create configmap my-service2-stubs-files --from-file=path/to/your/service2/__files ```  Install the chart passing the `stubs` as a value omitting the suffixes as both `mappings` and `__files` folders are handled transparently during initialization depending on their existence.  ```console helm install my-wiremock deliveryhero/wiremock \   --set consumer=my-consumer   --set "consumer.stubs.my-service1-stubs=/mnt/my-service1-stubs" \   --set "consumer.stubs.my-service2-stubs=/mnt/my-service2-stubs" ```  WireMock''s [admin API](http://wiremock.org/docs/api/) is not publicly exposed, but can be accessed using port forwarding.  ```console kubectl port-forward my-wiremock-123456789a-bcdef 8080 ```  The HTTP API can then be accessed using `http://localhost:8080/__admin/docs/` where a swagger UI is availabe.  > :warning: this does not work out for multi instance setups as there is no synchronization of mappings created using the HTTP API between multiple instances.  In case JSON files need to be provided, which are too large for usual `ConfigMap`s, one can define a binary config map with a zip archive that contains the file in question.  ```console gzip large.json kubectl create configmap my-binary-stub --from-file=large.json.gz ```  The resulting archive can be best installed in the wiremock using a `values.yaml` file.  ```yaml consumer:   initContainer:   - name: unzip-large-file     image: busybox:latest     command: ["sh", "-c", "cp /archive/large.json.gz /working/mappings; gunzip /working/mappings/large.json.gz"]     volumeMounts:     - mountPath: /working       name: working     - mountPath: /archive       name: my-binary-stub   initVolume:   - name: my-binary-stub     configMap:       name: my-binary-stub ``` '
-      digest: b8afee55e24020a45b15d473de06e5e978ba0410c39458dc69513194c5ae06b0
+      digest: aaaae5fbbe11f2d7ea502912efda92f7adfa62d50c639f23abaa5e69f490bb4c
       home: http://wiremock.org/
       maintainers:
         - name: mshero
@@ -8783,4 +8783,4 @@ entries:
       urls:
         - https://github.com/newrelic-forks/node-local-dns-cache-chart/releases/download/wiremock-1.1.0/wiremock-1.1.0.tgz
       version: 1.1.0
-generated: "2025-11-04T08:59:18.039314773Z"
+generated: "2025-11-04T12:09:55.54726985Z"
